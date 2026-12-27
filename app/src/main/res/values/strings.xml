@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppLogger</string>
+    <string name="accessibility_service_label">AppLogger Activity Service</string>
+    <string name="accessibility_service_description">Logs app opens, closes, and screen transitions locally to activity_log.txt on this device. No data leaves your device.</string>
+</resources>

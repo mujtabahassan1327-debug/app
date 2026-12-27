@@ -1,0 +1,6 @@
+{
+  "name": "AppLogger",
+  "description": "On-device Android app activity, screen transition, and usage statistics logger with live timeline and raw log viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
